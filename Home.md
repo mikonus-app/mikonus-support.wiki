@@ -9,14 +9,23 @@ Mikonus lets you create your home in 3D, connect your smart-home devices and use
 ### Getting Started
 Learn how to create your first home and get started with Mikonus.
 
-### Smart Home
+## Smart Home Connections
+
+Mikonus can connect to supported smart-home systems and use their devices directly inside your 3D home.
+
+Currently supported:
 
 - Homey
 - Home Assistant
-- Hue
-- HomeKit
+- Philips Hue
+- Apple HomeKit
 
-Learn how to connect your smart-home system, assign devices and publish your home to supported dashboards.
+## Dashboard Publishing
+
+Mikonus can publish your home as an interactive dashboard to:
+
+- Homey
+- Home Assistant
 
 ### Device Compatibility
 Learn how Mikonus detects smart-home devices and what to do if a device or capability is not supported correctly.
