@@ -13,6 +13,8 @@ Learn how to create your first home and get started with Mikonus.
 
 - Homey
 - Home Assistant
+- Hue
+- HomeKit
 
 Learn how to connect your smart-home system, assign devices and publish your home to supported dashboards.
 
