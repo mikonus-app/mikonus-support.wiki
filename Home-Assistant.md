@@ -1,5 +1,5 @@
 # Home Assistant
-<img width="1486" height="746" alt="ha-dashboard" src="https://github.com/user-attachments/assets/114224a2-dba9-4e64-ab50-bb4eb2ae04f3" />
+<img width="600" alt="ha-dashboard" src="https://github.com/user-attachments/assets/114224a2-dba9-4e64-ab50-bb4eb2ae04f3" />
 
 With Mikonus, you can publish your home as an interactive 3D dashboard in Home Assistant.
 
