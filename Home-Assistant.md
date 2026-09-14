@@ -27,7 +27,7 @@ Add the Mikonus repository and select:
 
 Repository:
 
-`https://github.com/gine78/mikonus-home-assistant`
+`https://github.com/mikonus-app/mikonus-home-assistant`
 
 Confirm by selecting **Add**.
 
