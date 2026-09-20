@@ -2,6 +2,8 @@
 
 Mikonus can connect to Homey and use your Homey devices directly inside your 3D home.
 
+https://homey.app/de-de/app/app.mikonus.dashboard/Mikonus/test/
+
 ## Connect Homey
 
 Open:
